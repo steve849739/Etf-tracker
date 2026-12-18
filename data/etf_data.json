@@ -1,24 +1,28 @@
 {
-  "fetched_at": "2026-12-17T07:34:19.501542",
+  "fetched_at": "2026-12-18T06:57:00.978155",
   "mode": "daily",
   "funds": [
     {
       "name": "上证50华夏",
       "code": "510050",
       "source": "上交所",
-      "base_share": null,
+      "base_share": 5666466.68,
       "base_date": "2025-12-31",
-      "_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "latest": null
+      "latest": {
+        "date": "2026-12-17",
+        "share": 2497566.68
+      }
     },
     {
       "name": "沪深300etf华泰柏瑞",
       "code": "510300",
       "source": "上交所",
-      "base_share": null,
+      "base_share": 8882958.77,
       "base_date": "2025-12-31",
-      "_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "latest": null
+      "latest": {
+        "date": "2026-12-17",
+        "share": 6072168.77
+      }
     },
     {
       "name": "沪深300ETF嘉实",
@@ -27,8 +31,8 @@
       "base_share": null,
       "base_date": "2025-12-31",
       "latest": {
-        "date": "2026-12-16",
-        "share": 2133561.66
+        "date": "2026-12-17",
+        "share": 2133831.66
       }
     },
     {
@@ -38,8 +42,8 @@
       "base_share": 3150245.49,
       "base_date": "2025-12-31",
       "latest": {
-        "date": "2026-12-16",
-        "share": 6265445.49
+        "date": "2026-12-17",
+        "share": 6268945.49
       }
     }
   ]
