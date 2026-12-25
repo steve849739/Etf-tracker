@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T07:41:54.552219",
+  "fetched_at": "2026-12-25T07:54:00.786524",
   "mode": "daily",
   "funds": [
     {
@@ -8,8 +8,10 @@
       "source": "上交所",
       "base_share": 5666466.68,
       "base_date": "2025-12-31",
-      "_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "latest": null
+      "latest": {
+        "date": "2026-12-24",
+        "share": 2683236.68
+      }
     },
     {
       "name": "沪深300etf华泰柏瑞",
@@ -17,8 +19,10 @@
       "source": "上交所",
       "base_share": 8882958.77,
       "base_date": "2025-12-31",
-      "_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "latest": null
+      "latest": {
+        "date": "2026-12-24",
+        "share": 6780288.77
+      }
     },
     {
       "name": "沪深300ETF嘉实",
@@ -27,7 +31,7 @@
       "base_share": null,
       "base_date": "2025-12-31",
       "latest": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "share": 2128521.66
       }
     },
@@ -38,8 +42,8 @@
       "base_share": 3150245.49,
       "base_date": "2025-12-31",
       "latest": {
-        "date": "2026-12-23",
-        "share": 6369945.49
+        "date": "2026-12-24",
+        "share": 6368745.49
       }
     }
   ]
